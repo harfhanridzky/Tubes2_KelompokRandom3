@@ -1,0 +1,21 @@
+{
+  "name": "tubes2-backend",
+  "version": "1.0.0",
+  "description": "Backend BFS/DFS DOM Tree Traversal - IF2211 Tubes2",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node --import tsx/esm src/index.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.14.0",
+    "hono": "^4.7.7",
+    "htmlparser2": "^9.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0"
+  }
+}
